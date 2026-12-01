@@ -6,9 +6,127 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 0,
-  "updatedAt": "2026-11-30T02:25:10.669937+00:00",
-  "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+  "updatedAt": "2026-12-01T09:45:05.874656+00:00",
+  "checkedAt": "2026-12-01T09:45:05.874656+00:00",
   "articles": [
+    {
+      "id": "8b9864f7662b72a4acb0",
+      "title": "BridgeBio Oncology Therapeutics Reports Early Clinical Activity for BBO-11818 and BBO-10203, Advancing RAS-Pathway Combination Development Strategy",
+      "url": "https://www.biospace.com/press-releases/bridgebio-oncology-therapeutics-reports-early-clinical-activity-for-bbo-11818-and-bbo-10203-advancing-ras-pathway-combination-development-strategy",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-01T02:07:10+00:00",
+      "molecules": [
+        "bevacizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-01T09:45:05.874656+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "815f72ebab13731ca1df",
+      "title": "Apotex launches RANVU™, Canada's first ranibizumab biosimilar available in vial and pre-filled syringe formats",
+      "url": "https://www.biospace.com/press-releases/apotex-launches-ranvu-canadas-first-ranibizumab-biosimilar-available-in-vial-and-pre-filled-syringe-formats",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-01T01:16:36+00:00",
+      "molecules": [
+        "aflibercept",
+        "ranibizumab"
+      ],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-01T09:45:05.874656+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "815d22e9aa3bf2c9ae52",
+      "title": "Summit shares rebound with frontline lung cancer data",
+      "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+      "source": "BioPharma Dive",
+      "sourceId": "biopharmadive",
+      "publishedAt": "2026-11-30T17:22:00+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "feed-title-description",
+      "firstSeenAt": "2026-12-01T09:45:05.874656+00:00",
+      "type": "article"
+    },
+    {
+      "id": "eacaabafc5c34ecb4a58",
+      "title": "The Next Group of Biologics MFP Negotiations: Five With Biosimilar Implications",
+      "url": "https://biosimilarsrr.com/2026/11/30/the-next-group-of-biologics-mfp-negotiations-five-with-biosimilar-implications/",
+      "source": "BR&R",
+      "sourceId": "brr",
+      "publishedAt": "2026-11-30T16:45:44+00:00",
+      "molecules": [
+        "omalizumab"
+      ],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-01T09:45:05.874656+00:00",
+      "type": "article"
+    },
+    {
+      "id": "ef03865b25b4b450e0f3",
+      "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
+      "url": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
+      "source": "Fierce Biotech",
+      "sourceId": "fiercebiotech",
+      "publishedAt": "2026-11-30T15:24:00+00:00",
+      "molecules": [
+        "trastuzumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-01T09:45:05.874656+00:00",
+      "type": "article"
+    },
+    {
+      "id": "31dc41da8583c6eea81d",
+      "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+      "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
+      "source": "STAT",
+      "sourceId": "stat",
+      "publishedAt": "2026-11-30T13:05:02+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "feed-title-description",
+      "firstSeenAt": "2026-12-01T09:45:05.874656+00:00",
+      "type": "article"
+    },
+    {
+      "id": "934cf6bfc346e98e60f4",
+      "title": "The EU Joint Clinical Assessment: Strategic Implications for European Launches",
+      "url": "https://www.pharmexec.com/view/eu-joint-clinical-assessment-strategic-implications-european-launches",
+      "source": "Pharmaceutical Executive",
+      "sourceId": "pharmexec",
+      "publishedAt": "2026-11-30T11:00:00+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-01T09:45:05.874656+00:00",
+      "type": "article"
+    },
     {
       "id": "294547d01945ce9cf192",
       "title": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States",
@@ -5100,18 +5218,18 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 0,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
+      "bodyMatched": 1,
       "deferred": 0
     },
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "partial",
       "discovered": 25,
       "new": 0,
@@ -5123,7 +5241,7 @@
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "ok",
       "discovered": 6,
       "new": 0,
@@ -5134,75 +5252,75 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "ok",
-      "discovered": 247,
-      "new": 1,
+      "discovered": 397,
+      "new": 2,
       "errors": 0,
-      "bodyMatched": 1,
-      "deferred": 213
+      "bodyMatched": 2,
+      "deferred": 339
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
-      "status": "unavailable",
-      "discovered": 0,
-      "new": 0,
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "status": "ok",
+      "discovered": 7,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
-      "lastError": "No article links discovered"
+      "bodyMatched": 1,
+      "deferred": 0
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "ok",
-      "discovered": 30,
-      "new": 0,
+      "discovered": 29,
+      "new": 1,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 30,
+      "deferred": 23,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 0,
+      "new": 1,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 10,
+      "deferred": 7,
       "collectionMode": "rss-only"
     },
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "ok",
       "discovered": 25,
-      "new": 0,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
-      "deferred": 24
+      "bodyMatched": 1,
+      "deferred": 15
     },
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 10
+      "deferred": 7
     },
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-11-30T02:25:10.669937+00:00",
+      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
