@@ -6,9 +6,73 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 0,
-  "updatedAt": "2026-12-01T09:45:05.874656+00:00",
-  "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+  "updatedAt": "2026-12-02T16:37:00.768061+00:00",
+  "checkedAt": "2026-12-02T16:37:00.768061+00:00",
   "articles": [
+    {
+      "id": "bd43c843ee4a56f6fda0",
+      "title": "Alligator Bioscience Comments on Henlius Dosing First Patient in Phase 2 Study of HLX22 in HER2-Positive Colorectal Cancer",
+      "url": "https://www.biospace.com/press-releases/alligator-bioscience-comments-on-henlius-dosing-first-patient-in-phase-2-study-of-hlx22-in-her2-positive-colorectal-cancer",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-02T14:56:47+00:00",
+      "molecules": [
+        "trastuzumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-02T16:37:00.768061+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "bb700439412fd7c7a953",
+      "title": "Outlook Therapeutics Announces LYTENAVA® (bevacizumab-vikg) Injection Now Available for Ordering",
+      "url": "https://www.biospace.com/press-releases/outlook-therapeutics-announces-lytenava-bevacizumab-vikg-injection-now-available-for-ordering",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-02T14:27:30+00:00",
+      "molecules": [
+        "bevacizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-02T16:37:00.768061+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "09e7f2d565ddf31b7dd6",
+      "title": "CatalYm raises $153M to race Pfizer for oncology opportunity",
+      "url": "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity",
+      "source": "Fierce Biotech",
+      "sourceId": "fiercebiotech",
+      "publishedAt": "2026-12-02T14:06:00+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-02T16:37:00.768061+00:00",
+      "type": "article"
+    },
+    {
+      "id": "cfee9a1cfb0f6ccd74de",
+      "title": "STAT+: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
+      "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/",
+      "source": "STAT",
+      "sourceId": "stat",
+      "publishedAt": "2026-12-01T14:23:54+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "feed-title-description",
+      "firstSeenAt": "2026-12-02T16:37:00.768061+00:00",
+      "type": "article"
+    },
     {
       "id": "8b9864f7662b72a4acb0",
       "title": "BridgeBio Oncology Therapeutics Reports Early Clinical Activity for BBO-11818 and BBO-10203, Advancing RAS-Pathway Combination Development Strategy",
@@ -5218,30 +5282,29 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 1,
+      "new": 0,
       "errors": 0,
-      "bodyMatched": 1,
+      "bodyMatched": 0,
       "deferred": 0
     },
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
-      "status": "partial",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "status": "ok",
       "discovered": 25,
       "new": 0,
-      "errors": 1,
+      "errors": 0,
       "bodyMatched": 0,
-      "deferred": 18,
-      "lastError": "Unexpected publisher redirect/host: www.google.com"
+      "deferred": 18
     },
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
       "discovered": 6,
       "new": 0,
@@ -5252,81 +5315,81 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
-      "discovered": 397,
+      "discovered": 541,
       "new": 2,
       "errors": 0,
       "bodyMatched": 2,
-      "deferred": 339
+      "deferred": 481
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
-      "discovered": 7,
-      "new": 1,
+      "discovered": 11,
+      "new": 0,
       "errors": 0,
-      "bodyMatched": 1,
-      "deferred": 0
+      "bodyMatched": 0,
+      "deferred": 3
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
-      "discovered": 29,
+      "discovered": 28,
       "new": 1,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 23,
+      "deferred": 20,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 1,
+      "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 7,
+      "deferred": 1,
       "collectionMode": "rss-only"
     },
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 1,
       "errors": 0,
       "bodyMatched": 1,
-      "deferred": 15
+      "deferred": 14
     },
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 7
+      "deferred": 5
     },
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-01T09:45:05.874656+00:00",
+      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 21
+      "deferred": 19
     }
   ],
   "molecules": [
