@@ -6,9 +6,91 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 0,
-  "updatedAt": "2026-12-02T16:37:00.768061+00:00",
-  "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+  "updatedAt": "2026-12-03T20:53:52.876415+00:00",
+  "checkedAt": "2026-12-03T20:53:52.876415+00:00",
   "articles": [
+    {
+      "id": "bc1363602db9b56f0bf1",
+      "title": "Outlook Therapeutics to Host Analyst Day Featuring Leading Ophthalmologists and Practice Management Experts to Discuss LYTENAVA® U.S. Commercial Opportunity",
+      "url": "https://www.biospace.com/press-releases/outlook-therapeutics-to-host-analyst-day-featuring-leading-ophthalmologists-and-practice-management-experts-to-discuss-lytenava-u-s-commercial-opportunity",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-03T14:47:25+00:00",
+      "molecules": [
+        "bevacizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "af7d683ceb522a59b80f",
+      "title": "Tenpoint Therapeutics and Apotex Announce Exclusive Licensing Agreement to Commercialize YUVEZZI™ in Canada",
+      "url": "https://www.biospace.com/press-releases/tenpoint-therapeutics-and-apotex-announce-exclusive-licensing-agreement-to-commercialize-yuvezzi-in-canada",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-03T14:11:33+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "5811009f54da4901179d",
+      "title": "Novocure Completes Enrollment in Phase 3 KEYNOTE D58 Trial of Tumor Treating Fields and KEYTRUDA® (Pembrolizumab) for Newly Diagnosed Glioblastoma",
+      "url": "https://www.biospace.com/press-releases/novocure-completes-enrollment-in-phase-3-keynote-d58-trial-of-tumor-treating-fields-and-keytruda-pembrolizumab-for-newly-diagnosed-glioblastoma",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-03T14:00:41+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "5c3af51ef04dc567774b",
+      "title": "U.S. FDA Accepts Merck’s sBLAs for Review for KEYTRUDA® (pembrolizumab) and KEYTRUDA QLEX™ (pembrolizumab and berahyaluronidase alfa-pmph), Each as Monotherapy, for Certain Patients With dMMR Advanced or Recurrent Endometrial Cancer",
+      "url": "https://www.biospace.com/press-releases/u-s-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patients-with-dmmr-advanced-or-recurrent-endometrial-cancer",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-03T13:59:51+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "e5ac7facabce7bc92154",
+      "title": "Apotex announces exclusive licensing agreement with Tenpoint Therapeutics for YUVEZZI™ in Canada",
+      "url": "https://www.biospace.com/press-releases/apotex-announces-exclusive-licensing-agreement-with-tenpoint-therapeutics-for-yuvezzi-in-canada",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-03T13:58:56+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
+      "type": "press-release"
+    },
     {
       "id": "bd43c843ee4a56f6fda0",
       "title": "Alligator Bioscience Comments on Henlius Dosing First Patient in Phase 2 Study of HLX22 in HER2-Positive Colorectal Cancer",
@@ -5282,7 +5364,7 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -5293,18 +5375,18 @@
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 18
+      "deferred": 19
     },
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
       "discovered": 6,
       "new": 0,
@@ -5315,75 +5397,75 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
-      "discovered": 541,
-      "new": 2,
+      "discovered": 518,
+      "new": 5,
       "errors": 0,
-      "bodyMatched": 2,
-      "deferred": 481
+      "bodyMatched": 5,
+      "deferred": 458
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
-      "discovered": 11,
+      "discovered": 8,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 3
+      "deferred": 2
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
-      "discovered": 28,
-      "new": 1,
+      "discovered": 29,
+      "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 20,
+      "deferred": 22,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 1,
+      "deferred": 7,
       "collectionMode": "rss-only"
     },
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
       "discovered": 25,
-      "new": 1,
+      "new": 0,
       "errors": 0,
-      "bodyMatched": 1,
-      "deferred": 14
+      "bodyMatched": 0,
+      "deferred": 17
     },
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 5
+      "deferred": 0
     },
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-02T16:37:00.768061+00:00",
+      "checkedAt": "2026-12-03T20:53:52.876415+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
