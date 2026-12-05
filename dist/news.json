@@ -6,9 +6,112 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 0,
-  "updatedAt": "2026-12-04T10:32:13.528112+00:00",
-  "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+  "updatedAt": "2026-12-05T02:45:00.932847+00:00",
+  "checkedAt": "2026-12-05T02:45:00.932847+00:00",
   "articles": [
+    {
+      "id": "2ac48c73ab211d1d6061",
+      "title": "Pharmaceutical Executive Daily: FDA Approves Jyelei",
+      "url": "https://www.pharmexec.com/view/daily-fda-approves-jyelei",
+      "source": "Pharmaceutical Executive",
+      "sourceId": "pharmexec",
+      "publishedAt": "2026-12-04T18:33:38+00:00",
+      "molecules": [
+        "aflibercept"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "title-description",
+      "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
+      "type": "article"
+    },
+    {
+      "id": "61956a2e1b59b55b7643",
+      "title": "Avenzo Therapeutics Announces Preliminary Results from Partner VelaVigo’s Phase 1 China-Based Study of VBC103 (AVZO-103), a Potential First-in-Class Nectin-4/TROP2 Bispecific ADC, Presented at ESMO Asia Congress 2026",
+      "url": "https://www.biospace.com/press-releases/avenzo-therapeutics-announces-preliminary-results-from-partner-velavigos-phase-1-china-based-study-of-vbc103-avzo-103-a-potential-first-in-class-nectin-4-trop2-bispecific-adc-presented-at-esmo-asia-congress-2026",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-04T14:49:12+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "7feb7515a4fdff8dae1b",
+      "title": "Biosimilars Save Billions for the Health System, but Have They Saved Patients a Penny?",
+      "url": "https://biosimilarsrr.com/2026/12/04/biosimilars-save-billions-for-the-health-system-but-have-they-saved-patients-a-penny/",
+      "source": "BR&R",
+      "sourceId": "brr",
+      "publishedAt": "2026-12-04T14:30:00+00:00",
+      "molecules": [
+        "adalimumab",
+        "insulin glargine"
+      ],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
+      "type": "article"
+    },
+    {
+      "id": "013c59174eb5bb992b28",
+      "title": "Caris Life Sciences to Present Featured Research at the 2026 San Antonio Breast Cancer Symposium",
+      "url": "https://www.biospace.com/press-releases/caris-life-sciences-to-present-featured-research-at-the-2026-san-antonio-breast-cancer-symposium",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-04T14:10:58+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "c5f0714dffd47830f94c",
+      "title": "FDA Approves Jyelei As Interchangeable Biosimilar to Eylea",
+      "url": "https://www.pharmexec.com/view/fda-approves-jyelei-interchangeable-biosimilar-eylea",
+      "source": "Pharmaceutical Executive",
+      "sourceId": "pharmexec",
+      "publishedAt": "2026-12-04T14:02:25+00:00",
+      "molecules": [
+        "aflibercept",
+        "denosumab",
+        "golimumab"
+      ],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
+      "type": "article"
+    },
+    {
+      "id": "16863984bd7a73223072",
+      "title": "TAGRISSO® (osimertinib) plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive at five years",
+      "url": "https://www.biospace.com/press-releases/tagrisso-osimertinib-plus-chemotherapy-demonstrated-unprecedented-landmark-survival-in-egfr-mutated-advanced-lung-cancer-with-more-than-40-of-patients-alive-at-five-years",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-04T13:36:28+00:00",
+      "molecules": [
+        "trastuzumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
+      "type": "press-release"
+    },
     {
       "id": "68fe7a8182ce602843e9",
       "title": "Alvotech Receives U.S. FDA Approval for AVT06, its Biosimilar to Eylea®",
@@ -5403,29 +5506,30 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 0,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
+      "bodyMatched": 1,
       "deferred": 0
     },
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
-      "status": "ok",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
+      "status": "partial",
       "discovered": 25,
       "new": 0,
-      "errors": 0,
+      "errors": 1,
       "bodyMatched": 0,
-      "deferred": 20
+      "deferred": 19,
+      "lastError": "Unexpected publisher redirect/host: www.google.com"
     },
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
       "discovered": 6,
       "new": 0,
@@ -5436,75 +5540,75 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
-      "discovered": 496,
-      "new": 2,
+      "discovered": 409,
+      "new": 3,
       "errors": 0,
-      "bodyMatched": 2,
-      "deferred": 431
+      "bodyMatched": 3,
+      "deferred": 344
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
-      "discovered": 8,
-      "new": 0,
+      "discovered": 9,
+      "new": 2,
       "errors": 0,
-      "bodyMatched": 0,
-      "deferred": 8
+      "bodyMatched": 1,
+      "deferred": 4
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
-      "discovered": 29,
+      "discovered": 30,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 27,
+      "deferred": 23,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 10,
+      "deferred": 7,
       "collectionMode": "rss-only"
     },
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 21
+      "deferred": 18
     },
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 10
+      "deferred": 9
     },
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-04T10:32:13.528112+00:00",
+      "checkedAt": "2026-12-05T02:45:00.932847+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
