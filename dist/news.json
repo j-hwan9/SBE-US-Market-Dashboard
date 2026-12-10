@@ -6,9 +6,111 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 0,
-  "updatedAt": "2026-12-09T05:19:13.822726+00:00",
-  "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+  "updatedAt": "2026-12-10T09:13:10.059892+00:00",
+  "checkedAt": "2026-12-10T09:13:10.059892+00:00",
   "articles": [
+    {
+      "id": "6001d582c1c3ae8ec83b",
+      "title": "Results from the Phase III OptiTROP-Breast03 Study of Sacituzumab Tirumotecan (sac-TMT) in First-line TNBC Presented at the 2026 SABCS",
+      "url": "https://www.biospace.com/press-releases/results-from-the-phase-iii-optitrop-breast03-study-of-sacituzumab-tirumotecan-sac-tmt-in-first-line-tnbc-presented-at-the-2026-sabcs",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-10T06:15:08+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-10T09:13:10.059892+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "cc6f2bc790723cc8995c",
+      "title": "Immutep Announces Final Overall Survival Results Reinforcing the Potential of Chemo-Free Therapy in First-Line PD-L1 Negative Head and Neck Cancer",
+      "url": "https://www.biospace.com/press-releases/immutep-announces-final-overall-survival-results-reinforcing-the-potential-of-chemo-free-therapy-in-first-line-pd-l1-negative-head-and-neck-cancer",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-10T06:14:37+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-10T09:13:10.059892+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "4119257603b16f9bdbd4",
+      "title": "Immunocore will present Phase 1 data for brenetafusp monotherapy and in combination with bevacizumab in HLA-A*02:01-positive women with advanced ovarian cancer during an oral presentation at ESMO Immuno-Oncology 2026",
+      "url": "https://www.biospace.com/press-releases/immunocore-will-present-phase-1-data-for-brenetafusp-monotherapy-and-in-combination-with-bevacizumab-in-hla-a-02-01-positive-women-with-advanced-ovarian-cancer-during-an-oral-presentation-at-esmo-immuno-oncology-2026",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-10T06:13:29+00:00",
+      "molecules": [
+        "bevacizumab",
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-10T09:13:10.059892+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "325551dccf45463554ed",
+      "title": "Zydus and Polpharma Biologics sign exclusive licence, supply and commercialisation agreement for proposed guselkumab biosimilar in the US and Canada",
+      "url": "https://www.biospace.com/press-releases/zydus-and-polpharma-biologics-sign-exclusive-licence-supply-and-commercialisation-agreement-for-proposed-guselkumab-biosimilar-in-the-us-and-canada",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-10T03:58:15+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-10T09:13:10.059892+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "5be0388da990d38c5811",
+      "title": "Iksuda Presents Positive Clinical Data at SABCS for IKS014 in Patients with HER2+ Breast Cancer Who Have Previously Received Enhertu",
+      "url": "https://www.biospace.com/press-releases/iksuda-presents-positive-clinical-data-at-sabcs-for-iks014-in-patients-with-her2-breast-cancer-who-have-previously-received-enhertu",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-10T02:13:40+00:00",
+      "molecules": [
+        "trastuzumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-10T09:13:10.059892+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "e2180d3643cf002ba937",
+      "title": "October 2028 Is the Potential Launch Date for Amgen’s Nivolumab Biosimilar",
+      "url": "https://biosimilarsrr.com/2026/12/09/october-2028-is-the-potential-launch-date-for-amgens-nivolumab-biosimilar/",
+      "source": "BR&R",
+      "sourceId": "brr",
+      "publishedAt": "2026-12-09T19:27:41+00:00",
+      "molecules": [
+        "aflibercept",
+        "denosumab",
+        "golimumab"
+      ],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-10T09:13:10.059892+00:00",
+      "type": "article"
+    },
     {
       "id": "ec26d969e44a3f0af551",
       "title": "AMGEN ANNOUNCES 2027 FIRST QUARTER DIVIDEND",
@@ -5715,29 +5817,29 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 0,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
+      "bodyMatched": 1,
       "deferred": 0
     },
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "ok",
       "discovered": 25,
-      "new": 1,
+      "new": 0,
       "errors": 0,
-      "bodyMatched": 1,
-      "deferred": 18
+      "bodyMatched": 0,
+      "deferred": 19
     },
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -5748,41 +5850,41 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "ok",
-      "discovered": 549,
-      "new": 4,
+      "discovered": 498,
+      "new": 5,
       "errors": 0,
-      "bodyMatched": 4,
-      "deferred": 489
+      "bodyMatched": 5,
+      "deferred": 436
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "ok",
-      "discovered": 7,
+      "discovered": 11,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 3
+      "deferred": 4
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "ok",
-      "discovered": 33,
+      "discovered": 35,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 25,
+      "deferred": 29,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -5794,7 +5896,7 @@
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -5805,24 +5907,24 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 5
+      "deferred": 1
     },
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-09T05:19:13.822726+00:00",
+      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 21
+      "deferred": 19
     }
   ],
   "molecules": [
