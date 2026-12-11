@@ -6,9 +6,26 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 0,
-  "updatedAt": "2026-12-10T09:13:10.059892+00:00",
-  "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+  "updatedAt": "2026-12-11T10:46:34.923305+00:00",
+  "checkedAt": "2026-12-11T10:46:34.923305+00:00",
   "articles": [
+    {
+      "id": "d0a1155fe1e10e3a4b40",
+      "title": " Cost vs. Reward: The Growing Link Between Regulatory Complexity and Talent Demand",
+      "url": "https://www.pharmexec.com/view/cost-vs-reward-the-growing-link-between-regulatory-complexity-and-talent-demand",
+      "source": "Pharmaceutical Executive",
+      "sourceId": "pharmexec",
+      "publishedAt": "2026-12-10T18:00:00+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-11T10:46:34.923305+00:00",
+      "type": "article"
+    },
     {
       "id": "6001d582c1c3ae8ec83b",
       "title": "Results from the Phase III OptiTROP-Breast03 Study of Sacituzumab Tirumotecan (sac-TMT) in First-line TNBC Presented at the 2026 SABCS",
@@ -5817,18 +5834,18 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 1,
+      "new": 0,
       "errors": 0,
-      "bodyMatched": 1,
+      "bodyMatched": 0,
       "deferred": 0
     },
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
@@ -5839,7 +5856,7 @@
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -5850,53 +5867,53 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "ok",
-      "discovered": 498,
-      "new": 5,
+      "discovered": 244,
+      "new": 0,
       "errors": 0,
-      "bodyMatched": 5,
-      "deferred": 436
+      "bodyMatched": 0,
+      "deferred": 198
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "ok",
-      "discovered": 11,
-      "new": 0,
+      "discovered": 14,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
-      "deferred": 4
+      "bodyMatched": 1,
+      "deferred": 7
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "ok",
-      "discovered": 35,
+      "discovered": 32,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 29,
+      "deferred": 24,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 6,
+      "deferred": 7,
       "collectionMode": "rss-only"
     },
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -5907,24 +5924,24 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 1
+      "deferred": 0
     },
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-10T09:13:10.059892+00:00",
+      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 19
+      "deferred": 20
     }
   ],
   "molecules": [
