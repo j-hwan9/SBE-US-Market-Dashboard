@@ -6,9 +6,141 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 0,
-  "updatedAt": "2026-12-11T10:46:34.923305+00:00",
-  "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+  "updatedAt": "2026-12-12T10:54:42.470083+00:00",
+  "checkedAt": "2026-12-12T10:54:42.470083+00:00",
   "articles": [
+    {
+      "id": "001ce448c272f492b146",
+      "title": "Big Pharma Cannot Buy Its Way Out of the Patent Cliff",
+      "url": "https://www.pharmexec.com/view/big-pharma-cannot-buy-its-way-out-of-the-patent-cliff",
+      "source": "Pharmaceutical Executive",
+      "sourceId": "pharmexec",
+      "publishedAt": "2026-12-11T18:00:00+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-12T10:54:42.470083+00:00",
+      "type": "article"
+    },
+    {
+      "id": "5afb6af7be8f2466cf86",
+      "title": "Rezon Bio Successfully Completes Second FDA Inspection at Its Duchnice-Warsaw Facility",
+      "url": "https://www.biospace.com/press-releases/rezon-bio-successfully-completes-second-fda-inspection-at-its-duchnice-warsaw-facility",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-11T14:41:43+00:00",
+      "molecules": [],
+      "topics": [
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-12T10:54:42.470083+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "f494c1ac3cb166d711bf",
+      "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
+      "url": "https://www.biospace.com/press-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-11T14:40:55+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-12T10:54:42.470083+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "9f429ea0d89d8fd0f531",
+      "title": "Amneal Launches Ready-to-Use Sodium Bicarbonate Injection IV Bags",
+      "url": "https://www.biospace.com/press-releases/amneal-launches-ready-to-use-sodium-bicarbonate-injection-iv-bags",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-11T14:21:01+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-12T10:54:42.470083+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "61ed13460a5f9bbbff20",
+      "title": "Neion Bio Raises $25 Million to Expand into Innovative Biologics Development",
+      "url": "https://www.biospace.com/press-releases/neion-bio-raises-25-million-to-expand-into-innovative-biologics-development",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-11T14:20:46+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-12T10:54:42.470083+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "3ee063ff29699533fbc5",
+      "title": "MEDSIR presents new research results in brain metastases, triple-negative breast cancer and artificial intelligence at SABCS 2026",
+      "url": "https://www.biospace.com/press-releases/medsir-presents-new-research-results-in-brain-metastases-triple-negative-breast-cancer-and-artificial-intelligence-at-sabcs-2026",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-11T14:16:00+00:00",
+      "molecules": [
+        "pembrolizumab",
+        "trastuzumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-12T10:54:42.470083+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "0ffeec93114382600011",
+      "title": "CHMP recommends EU approval of Roche’s Gazyva/Gazyvaro for primary membranous nephropathy",
+      "url": "https://www.biospace.com/press-releases/chmp-recommends-eu-approval-of-roches-gazyva-gazyvaro-for-primary-membranous-nephropathy",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-11T14:12:59+00:00",
+      "molecules": [
+        "rituximab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-12T10:54:42.470083+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "d3fce13b7ce4b9650d6d",
+      "title": "Pasatru® (garetosmab) Recommended for EU Approval by the CHMP to Prevent Heterotopic Ossification (HO) in Adults with Fibrodysplasia Ossificans Progressiva (FOP)",
+      "url": "https://www.biospace.com/press-releases/pasatru-garetosmab-recommended-for-eu-approval-by-the-chmp-to-prevent-heterotopic-ossification-ho-in-adults-with-fibrodysplasia-ossificans-progressiva-fop",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-11T12:34:20+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-12T10:54:42.470083+00:00",
+      "type": "press-release"
+    },
     {
       "id": "d0a1155fe1e10e3a4b40",
       "title": " Cost vs. Reward: The Growing Link Between Regulatory Complexity and Talent Demand",
@@ -5834,7 +5966,7 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -5845,18 +5977,19 @@
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
-      "status": "ok",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
+      "status": "partial",
       "discovered": 25,
       "new": 0,
-      "errors": 0,
+      "errors": 1,
       "bodyMatched": 0,
-      "deferred": 19
+      "deferred": 18,
+      "lastError": "Unexpected publisher redirect/host: www.google.com"
     },
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -5867,53 +6000,53 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "ok",
-      "discovered": 244,
-      "new": 0,
+      "discovered": 181,
+      "new": 7,
       "errors": 0,
-      "bodyMatched": 0,
-      "deferred": 198
+      "bodyMatched": 7,
+      "deferred": 140
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "ok",
       "discovered": 14,
       "new": 1,
       "errors": 0,
       "bodyMatched": 1,
-      "deferred": 7
+      "deferred": 6
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "ok",
-      "discovered": 32,
+      "discovered": 31,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 24,
+      "deferred": 25,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 7,
+      "deferred": 6,
       "collectionMode": "rss-only"
     },
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -5924,24 +6057,24 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 0
+      "deferred": 9
     },
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-11T10:46:34.923305+00:00",
+      "checkedAt": "2026-12-12T10:54:42.470083+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 20
+      "deferred": 22
     }
   ],
   "molecules": [
