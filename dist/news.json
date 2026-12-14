@@ -6,9 +6,121 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 0,
-  "updatedAt": "2026-12-13T09:00:54.417656+00:00",
-  "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+  "updatedAt": "2026-12-14T09:21:41.875916+00:00",
+  "checkedAt": "2026-12-14T09:21:41.875916+00:00",
   "articles": [
+    {
+      "id": "69e7297ce774475047fb",
+      "title": "Ainnocence reports 21.2% of designs out-binding the reference antibody across 3,248 wet-lab tests",
+      "url": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-14T05:00:00+00:00",
+      "molecules": [
+        "bevacizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-14T09:21:41.875916+00:00",
+      "type": "article"
+    },
+    {
+      "id": "829ebab1ba5415d1214a",
+      "title": "Bristol Myers Squibb Presents Five-Year Landmark Survival Data for Breyanzi in Second-Line Large B-Cell Lymphoma and Highlights Progress Across Its Next-Generation CAR T Cell Therapy Pipeline at the 2026 ASH Annual Meeting",
+      "url": "https://www.biospace.com/press-releases/bristol-myers-squibb-presents-five-year-landmark-survival-data-for-breyanzi-in-second-line-large-b-cell-lymphoma-and-highlights-progress-across-its-next-generation-car-t-cell-therapy-pipeline-at-the-2026-ash-annual-meeting",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-14T04:08:45+00:00",
+      "molecules": [
+        "tocilizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-14T09:21:41.875916+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "6010aa6f86cbe4ad18c7",
+      "title": "ASH 2026 | Latest Data of InnoCare's Novel BCL2 Inhibitor Mesutoclax Demonstrates Outstanding Efficacy and Safety",
+      "url": "https://www.biospace.com/press-releases/ash-2026-latest-data-of-innocares-novel-bcl2-inhibitor-mesutoclax-demonstrates-outstanding-efficacy-and-safety",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-14T04:08:02+00:00",
+      "molecules": [
+        "rituximab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-14T09:21:41.875916+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "9b61d6d85d2734334bb1",
+      "title": "Climb Bio Presents Phase 1b Data for Budoprutug in Primary Immune Thrombocytopenia at the 68th ASH Annual Meeting",
+      "url": "https://www.biospace.com/press-releases/climb-bio-presents-phase-1b-data-for-budoprutug-in-primary-immune-thrombocytopenia-at-the-68th-ash-annual-meeting",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-14T04:06:01+00:00",
+      "molecules": [
+        "rituximab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-14T09:21:41.875916+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "adb1a0edeb70beb19a25",
+      "title": "New data reinforce CALQUENCE® as the leading backbone therapy for 1st-line chronic lymphocytic leukemia, offering durable outcomes and treatment flexibility",
+      "url": "https://www.biospace.com/press-releases/new-data-reinforce-calquence-as-the-leading-backbone-therapy-for-1st-line-chronic-lymphocytic-leukemia-offering-durable-outcomes-and-treatment-flexibility",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-14T03:54:40+00:00",
+      "molecules": [
+        "rituximab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-14T09:21:41.875916+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "cd397bbbba81566ab46b",
+      "title": "Ichnos Glenmark Innovation (IGI) Announces Updated Clinical Data of ISB 2001 (ABBV-2001) Trispecific T-Cell Engager in Heavily Pretreated Patients with Relapsed/Refractory Multiple Myeloma at the 68th ASH Annual Meeting",
+      "url": "https://www.biospace.com/press-releases/ichnos-glenmark-innovation-igi-announces-updated-clinical-data-of-isb-2001-abbv-2001-trispecific-t-cell-engager-in-heavily-pretreated-patients-with-relapsed-refractory-multiple-myeloma-at-the-68th-ash-annual-meeting",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-14T03:26:52+00:00",
+      "molecules": [
+        "tocilizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-14T09:21:41.875916+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "6d889ac82c00001cc3cf",
+      "title": "Legend Biotech Announces New CARVYKTI® Data Reinforcing Durable Outcomes in Earlier-Line Multiple Myeloma and Informing Strategies to Optimize Patient Care",
+      "url": "https://www.biospace.com/press-releases/legend-biotech-announces-new-carvykti-data-reinforcing-durable-outcomes-in-earlier-line-multiple-myeloma-and-informing-strategies-to-optimize-patient-care",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-14T03:23:00+00:00",
+      "molecules": [
+        "tocilizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-14T09:21:41.875916+00:00",
+      "type": "press-release"
+    },
     {
       "id": "001ce448c272f492b146",
       "title": "Big Pharma Cannot Buy Its Way Out of the Patent Cliff",
@@ -5966,7 +6078,7 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -5977,19 +6089,18 @@
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
-      "status": "partial",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
+      "status": "ok",
       "discovered": 25,
       "new": 0,
-      "errors": 3,
+      "errors": 0,
       "bodyMatched": 0,
-      "deferred": 17,
-      "lastError": "Unexpected publisher redirect/host: www.google.com"
+      "deferred": 17
     },
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6000,29 +6111,29 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
       "status": "ok",
-      "discovered": 52,
-      "new": 0,
+      "discovered": 74,
+      "new": 7,
       "errors": 0,
-      "bodyMatched": 0,
-      "deferred": 33
+      "bodyMatched": 7,
+      "deferred": 34
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
-      "status": "ok",
-      "discovered": 7,
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
+      "status": "unavailable",
+      "discovered": 0,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 6
+      "lastError": "No article links discovered"
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
       "status": "ok",
       "discovered": 31,
       "new": 0,
@@ -6034,7 +6145,7 @@
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6046,7 +6157,7 @@
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6057,7 +6168,7 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6068,13 +6179,13 @@
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-13T09:00:54.417656+00:00",
+      "checkedAt": "2026-12-14T09:21:41.875916+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 22
+      "deferred": 20
     }
   ],
   "molecules": [
