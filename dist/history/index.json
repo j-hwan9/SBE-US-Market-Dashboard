@@ -1,5 +1,533 @@
 [
   {
+    "purpleBookDate": "2026-10",
+    "productCount": 133,
+    "id": "20261215T151431000000Z",
+    "path": "history/20261215T151431000000Z.json",
+    "checkedAt": "2026-12-15T15:14:31+00:00",
+    "changes": {
+      "added": [
+        {
+          "id": "lucamzi-761187",
+          "brand": "Lucamzi",
+          "bla": "761187",
+          "molecule": "ranibizumab"
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "id": "ahzantive-761378",
+          "brand": "Ahzantive",
+          "bla": "761378",
+          "fields": [
+            "Interchangeability",
+            "NDC·조성",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "amjevita-761024",
+          "brand": "Amjevita",
+          "bla": "761024",
+          "fields": [
+            "Manufacturer",
+            "PI version"
+          ]
+        },
+        {
+          "id": "armlupeg-761212",
+          "brand": "Armlupeg",
+          "bla": "761212",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "avastin-125085",
+          "brand": "Avastin",
+          "bla": "125085",
+          "fields": [
+            "NDC·조성",
+            "PI version"
+          ]
+        },
+        {
+          "id": "avtozma-761420",
+          "brand": "Avtozma",
+          "bla": "761420",
+          "fields": [
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "avtozma-761498",
+          "brand": "Avtozma",
+          "bla": "761498",
+          "fields": [
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "avzivi-761198",
+          "brand": "Avzivi",
+          "bla": "761198",
+          "fields": [
+            "Product / source data"
+          ]
+        },
+        {
+          "id": "bomyntra-761398",
+          "brand": "Bomyntra",
+          "bla": "761398",
+          "fields": [
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "byooviz-761202",
+          "brand": "Byooviz",
+          "bla": "761202",
+          "fields": [
+            "NDC·조성",
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "conexxence-761398",
+          "brand": "Conexxence",
+          "bla": "761398",
+          "fields": [
+            "Dosage",
+            "PI version"
+          ]
+        },
+        {
+          "id": "degevma-761481",
+          "brand": "Degevma",
+          "bla": "761481",
+          "fields": [
+            "Manufacturer",
+            "NDC·조성",
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "enbrel-103795",
+          "brand": "Enbrel",
+          "bla": "103795",
+          "fields": [
+            "Manufacturer",
+            "PI version"
+          ]
+        },
+        {
+          "id": "enzeevu-761382",
+          "brand": "Enzeevu",
+          "bla": "761382",
+          "fields": [
+            "Interchangeability",
+            "Manufacturer",
+            "NDC·조성",
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "eydenzelt-761377",
+          "brand": "Eydenzelt",
+          "bla": "761377",
+          "fields": [
+            "Product / source data"
+          ]
+        },
+        {
+          "id": "garzulys-761497",
+          "brand": "Garzulys",
+          "bla": "761497",
+          "fields": [
+            "Product / source data"
+          ]
+        },
+        {
+          "id": "herceptin-103792",
+          "brand": "Herceptin",
+          "bla": "103792",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "herzuma-761091",
+          "brand": "Herzuma",
+          "bla": "761091",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "hulio-761154",
+          "brand": "Hulio",
+          "bla": "761154",
+          "fields": [
+            "Manufacturer",
+            "NDC·조성",
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "idacio-761255",
+          "brand": "Idacio",
+          "bla": "761255",
+          "fields": [
+            "Manufacturer",
+            "NDC·조성",
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "inflectra-125544",
+          "brand": "Inflectra",
+          "bla": "125544",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "jubbonti-761362",
+          "brand": "Jubbonti",
+          "bla": "761362",
+          "fields": [
+            "Manufacturer",
+            "Dosage",
+            "PI version"
+          ]
+        },
+        {
+          "id": "kanjinti-761073",
+          "brand": "Kanjinti",
+          "bla": "761073",
+          "fields": [
+            "Dosage",
+            "Indications",
+            "PI version"
+          ]
+        },
+        {
+          "id": "keytruda-125514",
+          "brand": "Keytruda",
+          "bla": "125514",
+          "fields": [
+            "Dosage",
+            "Indications",
+            "PI version"
+          ]
+        },
+        {
+          "id": "langlara-761412",
+          "brand": "Langlara",
+          "bla": "761412",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "lantus-021081",
+          "brand": "Lantus",
+          "bla": "021081",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "neulasta-125031",
+          "brand": "Neulasta",
+          "bla": "125031",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "neupogen-103353",
+          "brand": "Neupogen",
+          "bla": "103353",
+          "fields": [
+            "Manufacturer",
+            "PI version"
+          ]
+        },
+        {
+          "id": "nufymco-761473",
+          "brand": "Nufymco",
+          "bla": "761473",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "omlyclo-761399",
+          "brand": "Omlyclo",
+          "bla": "761399",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "otulfi-761379",
+          "brand": "Otulfi",
+          "bla": "761379",
+          "fields": [
+            "Dosage",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "pavblu-761298",
+          "brand": "Pavblu",
+          "bla": "761298",
+          "fields": [
+            "Interchangeability",
+            "PI version"
+          ]
+        },
+        {
+          "id": "poherdy-761450",
+          "brand": "Poherdy",
+          "bla": "761450",
+          "fields": [
+            "Product / source data"
+          ]
+        },
+        {
+          "id": "ponlimsi-761385",
+          "brand": "Ponlimsi",
+          "bla": "761385",
+          "fields": [
+            "Manufacturer",
+            "NDC·조성",
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "pyzchiva-761373",
+          "brand": "Pyzchiva",
+          "bla": "761373",
+          "fields": [
+            "Product / source data"
+          ]
+        },
+        {
+          "id": "pyzchiva-761425",
+          "brand": "Pyzchiva",
+          "bla": "761425",
+          "fields": [
+            "Product / source data"
+          ]
+        },
+        {
+          "id": "releuko-761082",
+          "brand": "Releuko",
+          "bla": "761082",
+          "fields": [
+            "Manufacturer",
+            "Dosage",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "riabni-761140",
+          "brand": "Riabni",
+          "bla": "761140",
+          "fields": [
+            "Manufacturer",
+            "Dosage",
+            "Indications",
+            "PI version"
+          ]
+        },
+        {
+          "id": "ruxience-761103",
+          "brand": "Ruxience",
+          "bla": "761103",
+          "fields": [
+            "Dosage",
+            "Indications",
+            "PI version"
+          ]
+        },
+        {
+          "id": "selarsdi-761343",
+          "brand": "Selarsdi",
+          "bla": "761343",
+          "fields": [
+            "NDC·조성",
+            "Dosage",
+            "Indications",
+            "PI version"
+          ]
+        },
+        {
+          "id": "simlandi-761299",
+          "brand": "Simlandi",
+          "bla": "761299",
+          "fields": [
+            "NDC·조성",
+            "PI version"
+          ]
+        },
+        {
+          "id": "simponi-125289",
+          "brand": "Simponi",
+          "bla": "125289",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "soliris-125166",
+          "brand": "Soliris",
+          "bla": "125166",
+          "fields": [
+            "Product / source data"
+          ]
+        },
+        {
+          "id": "steqeyma-761338",
+          "brand": "Steqeyma",
+          "bla": "761338",
+          "fields": [
+            "Dosage",
+            "Indications",
+            "PI version"
+          ]
+        },
+        {
+          "id": "stimufend-761173",
+          "brand": "Stimufend",
+          "bla": "761173",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "tysabri-125104",
+          "brand": "Tysabri",
+          "bla": "125104",
+          "fields": [
+            "PI version"
+          ]
+        },
+        {
+          "id": "wyost-761362",
+          "brand": "Wyost",
+          "bla": "761362",
+          "fields": [
+            "Product / source data"
+          ]
+        },
+        {
+          "id": "xolair-103976",
+          "brand": "Xolair",
+          "bla": "103976",
+          "fields": [
+            "NDC·조성",
+            "PI version"
+          ]
+        },
+        {
+          "id": "yesafili-761274",
+          "brand": "Yesafili",
+          "bla": "761274",
+          "fields": [
+            "Interchangeability",
+            "NDC·조성",
+            "Dosage",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "yesintek-761406",
+          "brand": "Yesintek",
+          "bla": "761406",
+          "fields": [
+            "Manufacturer",
+            "NDC·조성",
+            "Dosage",
+            "Indications",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "yuflyma-761219",
+          "brand": "Yuflyma",
+          "bla": "761219",
+          "fields": [
+            "허가·presentation"
+          ]
+        },
+        {
+          "id": "yusimry-761216",
+          "brand": "Yusimry",
+          "bla": "761216",
+          "fields": [
+            "Manufacturer",
+            "NDC·조성",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "zarxio-125553",
+          "brand": "Zarxio",
+          "bla": "125553",
+          "fields": [
+            "Manufacturer",
+            "Dosage",
+            "Storage·latex",
+            "PI version"
+          ]
+        },
+        {
+          "id": "ziextenzo-761045",
+          "brand": "Ziextenzo",
+          "bla": "761045",
+          "fields": [
+            "Product / source data"
+          ]
+        }
+      ]
+    }
+  },
+  {
     "purpleBookDate": "2026-09",
     "productCount": 132,
     "id": "20261006T013930000000Z",
