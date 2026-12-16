@@ -5,10 +5,58 @@
     "Policy"
   ],
   "classificationVersion": 2,
-  "classificationPending": 264,
-  "updatedAt": "2026-12-15T15:16:55.266789+00:00",
-  "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+  "classificationPending": 238,
+  "updatedAt": "2026-12-16T09:27:10.419573+00:00",
+  "checkedAt": "2026-12-16T09:27:10.419573+00:00",
   "articles": [
+    {
+      "id": "e33f3d2dc2abfac733e4",
+      "title": "5 China storylines that highlight biopharma’s shifting global landscape in 2026",
+      "url": "https://www.biospace.com/business/5-china-storylines-that-highlight-biopharmas-shifting-global-landscape-in-2026",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-16T05:20:00+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-16T09:27:10.419573+00:00",
+      "type": "article"
+    },
+    {
+      "id": "53d864db117c76b3c847",
+      "title": "Natera’s ASH Program Adds to Growing Evidence on MRD Utility in Lymphoma",
+      "url": "https://www.biospace.com/press-releases/nateras-ash-program-adds-to-growing-evidence-on-mrd-utility-in-lymphoma",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-16T02:25:10+00:00",
+      "molecules": [
+        "rituximab"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-16T09:27:10.419573+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "7c61fa7cb15b46295f57",
+      "title": "Legislation Will Finally Put an End to the Interchangeability Designation",
+      "url": "https://biosimilarsrr.com/2026/12/15/legislation-will-finally-put-an-end-to-the-interchangeability-designation/",
+      "source": "BR&R",
+      "sourceId": "brr",
+      "publishedAt": "2026-12-15T15:36:36+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-16T09:27:10.419573+00:00",
+      "type": "article"
+    },
     {
       "id": "cdc9ef4aa4dc88496fcc",
       "title": "Genentech’s Two-drug Lunsumio-based Regimen Keeps Nearly Two-thirds of People With Previously Treated Follicular Lymphoma Progression-free at Three Years",
@@ -432,7 +480,7 @@
       "topics": [
         "Market overall"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-09T05:19:13.822726+00:00",
       "type": "press-release"
@@ -448,7 +496,7 @@
       "topics": [
         "Market overall"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-09T05:19:13.822726+00:00",
       "type": "press-release"
@@ -464,7 +512,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-09T05:19:13.822726+00:00",
       "type": "press-release"
@@ -498,7 +546,7 @@
       "topics": [
         "Market overall"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-08T06:58:36.946722+00:00",
       "type": "press-release"
@@ -514,7 +562,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-08T06:58:36.946722+00:00",
       "type": "press-release"
@@ -572,7 +620,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-07T02:16:09.358829+00:00",
       "type": "press-release"
@@ -589,7 +637,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-07T02:16:09.358829+00:00",
       "type": "press-release"
@@ -621,7 +669,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
       "type": "press-release"
@@ -656,7 +704,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
       "type": "press-release"
@@ -692,7 +740,7 @@
         "trastuzumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-05T02:45:00.932847+00:00",
       "type": "press-release"
@@ -715,7 +763,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-04T10:32:13.528112+00:00",
       "type": "press-release"
@@ -731,7 +779,7 @@
         "trastuzumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-04T10:32:13.528112+00:00",
       "type": "press-release"
@@ -747,7 +795,7 @@
         "bevacizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
       "type": "press-release"
@@ -764,7 +812,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
       "type": "press-release"
@@ -780,7 +828,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
       "type": "press-release"
@@ -796,7 +844,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
       "type": "press-release"
@@ -813,7 +861,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-03T20:53:52.876415+00:00",
       "type": "press-release"
@@ -829,7 +877,7 @@
         "trastuzumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-02T16:37:00.768061+00:00",
       "type": "press-release"
@@ -845,7 +893,7 @@
         "bevacizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-02T16:37:00.768061+00:00",
       "type": "press-release"
@@ -893,7 +941,7 @@
         "bevacizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-01T09:45:05.874656+00:00",
       "type": "press-release"
@@ -1418,7 +1466,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-11-19T02:16:11.932523+00:00",
       "type": "article"
@@ -3716,7 +3764,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-15T23:34:07.802041+00:00",
       "type": "article"
@@ -3881,7 +3929,7 @@
       "topics": [
         "Market overall"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-15T23:34:07.802041+00:00",
       "type": "article"
@@ -4639,7 +4687,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-12T00:13:31.117268+00:00",
       "type": "article"
@@ -5685,7 +5733,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-09-09T03:53:47.818942+00:00",
       "type": "article"
@@ -5968,7 +6016,7 @@
       "topics": [
         "Market overall"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-09-09T09:19:16.698009+00:00",
       "type": "article"
@@ -6110,32 +6158,31 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 0,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 28,
-      "deferred": 0,
-      "reclassified": 28
+      "bodyMatched": 1,
+      "deferred": 0
     },
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "partial",
       "discovered": 25,
       "new": 0,
-      "errors": 13,
-      "bodyMatched": 5,
-      "deferred": 0,
+      "errors": 4,
+      "bodyMatched": 6,
+      "deferred": 11,
       "lastError": "Unexpected publisher redirect/host: www.google.com",
-      "reclassified": 5
+      "reclassified": 6
     },
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6146,57 +6193,54 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "ok",
-      "discovered": 348,
-      "new": 1,
+      "discovered": 334,
+      "new": 2,
       "errors": 0,
-      "bodyMatched": 21,
-      "deferred": 308,
+      "bodyMatched": 22,
+      "deferred": 293,
       "reclassified": 20
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "ok",
-      "discovered": 16,
-      "new": 1,
+      "discovered": 19,
+      "new": 0,
       "errors": 0,
-      "bodyMatched": 23,
-      "deferred": 0,
-      "reclassified": 24
+      "bodyMatched": 0,
+      "deferred": 15
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "ok",
       "discovered": 30,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 0,
-      "reclassified": 4,
+      "deferred": 25,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 0,
-      "reclassified": 6,
+      "deferred": 8,
       "collectionMode": "rss-only"
     },
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6207,25 +6251,24 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 0
+      "deferred": 6
     },
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-15T15:16:55.266789+00:00",
+      "checkedAt": "2026-12-16T09:27:10.419573+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
       "errors": 0,
-      "bodyMatched": 6,
-      "deferred": 0,
-      "reclassified": 6
+      "bodyMatched": 0,
+      "deferred": 22
     }
   ],
   "molecules": [
