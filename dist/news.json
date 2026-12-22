@@ -5,10 +5,58 @@
     "Policy"
   ],
   "classificationVersion": 2,
-  "classificationPending": 137,
-  "updatedAt": "2026-12-21T00:12:07.499598+00:00",
-  "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+  "classificationPending": 117,
+  "updatedAt": "2026-12-22T02:32:01.091268+00:00",
+  "checkedAt": "2026-12-22T02:32:01.091268+00:00",
   "articles": [
+    {
+      "id": "85c3795f885cf5677c1b",
+      "title": "U.S. FDA Approves Intravenous ENTYVIO® (vedolizumab) as First and Only Gut-Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn’s Disease",
+      "url": "https://www.biospace.com/press-releases/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-22T01:58:52+00:00",
+      "molecules": [
+        "natalizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-22T02:32:01.091268+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "da7413d13d2e318ea274",
+      "title": "Senate passes healthcare package in Congress’ final hours",
+      "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+      "source": "BioPharma Dive",
+      "sourceId": "biopharmadive",
+      "publishedAt": "2026-12-21T14:35:00+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "feed-title-description",
+      "firstSeenAt": "2026-12-22T02:32:01.091268+00:00",
+      "type": "article"
+    },
+    {
+      "id": "863a6616556232e9192d",
+      "title": "EU Pharmaceutical Reform: What Changes for U.S. Investors",
+      "url": "https://www.pharmexec.com/view/eu-reform-what-changes-us-investors",
+      "source": "Pharmaceutical Executive",
+      "sourceId": "pharmexec",
+      "publishedAt": "2026-12-21T11:00:00+00:00",
+      "molecules": [],
+      "topics": [
+        "Policy"
+      ],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-22T02:32:01.091268+00:00",
+      "type": "article"
+    },
     {
       "id": "95e5e8bfc982598723fb",
       "title": "PADCEV™ (enfortumab vedotin) in Combination with Keytruda® (pembrolizumab) Approved in Japan as the First and Only Perioperative Treatment Option for Cisplatin-Ineligible Adults with Muscle-Invasive Bladder Cancer",
@@ -3644,7 +3692,7 @@
         "bevacizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-20T00:08:00.686668+00:00",
       "type": "press-release"
@@ -3660,7 +3708,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-20T00:08:00.686668+00:00",
       "type": "press-release"
@@ -3694,7 +3742,7 @@
       "topics": [
         "Market overall"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-16T23:14:13.893253+00:00",
       "type": "press-release"
@@ -3711,7 +3759,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-16T23:14:13.893253+00:00",
       "type": "press-release"
@@ -3728,7 +3776,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-16T23:14:13.893253+00:00",
       "type": "press-release"
@@ -3747,7 +3795,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-16T23:14:13.893253+00:00",
       "type": "press-release"
@@ -3763,7 +3811,7 @@
         "rituximab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-17T22:51:52.830338+00:00",
       "type": "press-release"
@@ -3814,7 +3862,7 @@
         "insulin glargine"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-15T23:34:07.802041+00:00",
       "type": "press-release"
@@ -3831,7 +3879,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-15T23:34:07.802041+00:00",
       "type": "press-release"
@@ -3847,7 +3895,7 @@
         "rituximab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-14T23:41:03.279399+00:00",
       "type": "press-release"
@@ -3863,7 +3911,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-14T23:41:03.279399+00:00",
       "type": "press-release"
@@ -3879,7 +3927,7 @@
         "infliximab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-14T23:41:03.279399+00:00",
       "type": "press-release"
@@ -3916,7 +3964,7 @@
         "ustekinumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-14T00:09:01.325177+00:00",
       "type": "article"
@@ -3932,7 +3980,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-14T00:09:01.325177+00:00",
       "type": "article"
@@ -3949,7 +3997,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-18T22:45:52.987674+00:00",
       "type": "press-release"
@@ -3966,7 +4014,7 @@
         "Market overall",
         "Policy"
       ],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-18T22:45:52.987674+00:00",
       "type": "press-release"
@@ -3998,7 +4046,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-25T23:00:29.507881+00:00",
       "type": "press-release"
@@ -4014,7 +4062,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-25T23:00:29.507881+00:00",
       "type": "press-release"
@@ -4032,7 +4080,7 @@
         "ustekinumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-25T23:00:29.507881+00:00",
       "type": "press-release"
@@ -4048,7 +4096,7 @@
         "pembrolizumab"
       ],
       "topics": [],
-      "classificationSignature": "bb8babed37ba8dc48910f9647f096dda8e82413c7ae27938d32879482f8dfe3a",
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-10-25T23:00:29.507881+00:00",
       "type": "article"
@@ -6293,7 +6341,7 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6304,7 +6352,7 @@
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
@@ -6315,7 +6363,7 @@
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6326,54 +6374,54 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "ok",
-      "discovered": 1,
-      "new": 0,
+      "discovered": 145,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 40,
-      "deferred": 0,
-      "reclassified": 40
+      "bodyMatched": 21,
+      "deferred": 105,
+      "reclassified": 20
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
-      "status": "unavailable",
-      "discovered": 0,
-      "new": 0,
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
+      "status": "ok",
+      "discovered": 8,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
-      "lastError": "No article links discovered"
+      "bodyMatched": 1,
+      "deferred": 0
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "ok",
       "discovered": 33,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 33,
+      "deferred": 29,
       "collectionMode": "rss-only"
     },
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "ok",
       "discovered": 10,
-      "new": 0,
+      "new": 1,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 10,
+      "deferred": 5,
       "collectionMode": "rss-only"
     },
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6384,7 +6432,7 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6395,7 +6443,7 @@
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-21T00:12:07.499598+00:00",
+      "checkedAt": "2026-12-22T02:32:01.091268+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
