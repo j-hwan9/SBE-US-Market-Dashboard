@@ -6,8 +6,8 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 54,
-  "updatedAt": "2026-12-27T00:23:17.929472+00:00",
-  "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+  "updatedAt": "2026-12-28T00:32:57.315110+00:00",
+  "checkedAt": "2026-12-28T00:32:57.315110+00:00",
   "articles": [
     {
       "id": "a8d7981a444542c8f8cf",
@@ -6472,7 +6472,7 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6483,7 +6483,7 @@
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
@@ -6494,7 +6494,7 @@
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6505,18 +6505,18 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
-      "status": "ok",
-      "discovered": 13,
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "status": "unavailable",
+      "discovered": 0,
       "new": 0,
       "errors": 0,
       "bodyMatched": 0,
-      "deferred": 13
+      "lastError": "No article links discovered"
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6527,7 +6527,7 @@
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "ok",
       "discovered": 34,
       "new": 0,
@@ -6539,7 +6539,7 @@
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6551,7 +6551,7 @@
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6562,7 +6562,7 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6573,7 +6573,7 @@
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-27T00:23:17.929472+00:00",
+      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
