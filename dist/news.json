@@ -6,9 +6,58 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 54,
-  "updatedAt": "2026-12-28T00:32:57.315110+00:00",
-  "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+  "updatedAt": "2026-12-29T03:30:07.918388+00:00",
+  "checkedAt": "2026-12-29T03:30:07.918388+00:00",
   "articles": [
+    {
+      "id": "cd047c0254dd6375a0d6",
+      "title": "Verastem Oncology Advances VS-7375 KRAS G12D Clinical Program and Provides Year-End Portfolio Update",
+      "url": "https://www.biospace.com/press-releases/verastem-oncology-advances-vs-7375-kras-g12d-clinical-program-and-provides-year-end-portfolio-update",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-29T00:25:22+00:00",
+      "molecules": [
+        "bevacizumab",
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-29T03:30:07.918388+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "637869a50dcb804b4ad1",
+      "title": "The Case for Targeting Immune Dysfunction in ALS: Q&A with Arun Swaminathan",
+      "url": "https://www.pharmexec.com/view/-targeting-immune-dysfunction-als-qa-arun-swaminathan",
+      "source": "Pharmaceutical Executive",
+      "sourceId": "pharmexec",
+      "publishedAt": "2026-12-28T11:00:00+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-29T03:30:07.918388+00:00",
+      "type": "article"
+    },
+    {
+      "id": "613396f9b27bc457dcb0",
+      "title": "Innovent Announces NMPA Acceptance of a New Drug Application for Efdamrofusp Alfa (VEGFR/CR1), a First-in-class Bispecific Antibody for nAMD",
+      "url": "https://www.biospace.com/press-releases/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfr-cr1-a-first-in-class-bispecific-antibody-for-namd",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-28T01:33:18+00:00",
+      "molecules": [
+        "aflibercept"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-29T03:30:07.918388+00:00",
+      "type": "press-release"
+    },
     {
       "id": "a8d7981a444542c8f8cf",
       "title": "JP Morgan 2027 Preview: Merck Keeps Building Ahead of the Patent Cliff",
@@ -6472,7 +6521,7 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6483,7 +6532,7 @@
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
@@ -6494,7 +6543,7 @@
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6505,29 +6554,29 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
-      "status": "unavailable",
-      "discovered": 0,
-      "new": 0,
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "status": "ok",
+      "discovered": 43,
+      "new": 2,
       "errors": 0,
-      "bodyMatched": 0,
-      "lastError": "No article links discovered"
+      "bodyMatched": 2,
+      "deferred": 3
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
-      "status": "unavailable",
-      "discovered": 0,
-      "new": 0,
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "status": "ok",
+      "discovered": 2,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
-      "lastError": "No article links discovered"
+      "bodyMatched": 1,
+      "deferred": 0
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
       "status": "ok",
       "discovered": 34,
       "new": 0,
@@ -6539,7 +6588,7 @@
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6551,7 +6600,7 @@
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6562,7 +6611,7 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6573,7 +6622,7 @@
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-28T00:32:57.315110+00:00",
+      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
