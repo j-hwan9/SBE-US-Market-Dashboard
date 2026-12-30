@@ -6,9 +6,28 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 54,
-  "updatedAt": "2026-12-29T03:30:07.918388+00:00",
-  "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+  "updatedAt": "2026-12-30T01:47:58.838760+00:00",
+  "checkedAt": "2026-12-30T01:47:58.838760+00:00",
   "articles": [
+    {
+      "id": "eca625eb62f98e6d9514",
+      "title": "U.S. FDA Accepts for Review BLA for SB27, Samsung Bioepis’ Proposed Biosimilar to Keytruda (Pembrolizumab)",
+      "url": "https://www.biospace.com/press-releases/u-s-fda-accepts-for-review-bla-for-sb27-samsung-bioepis-proposed-biosimilar-to-keytruda-pembrolizumab",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-29T14:12:55+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [
+        "Market overall",
+        "Policy"
+      ],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-30T01:47:58.838760+00:00",
+      "type": "press-release"
+    },
     {
       "id": "cd047c0254dd6375a0d6",
       "title": "Verastem Oncology Advances VS-7375 KRAS G12D Clinical Program and Provides Year-End Portfolio Update",
@@ -56,6 +75,22 @@
       "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
       "matchBasis": "article",
       "firstSeenAt": "2026-12-29T03:30:07.918388+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "5b6af95db7447b0fc1fa",
+      "title": "Junshi Biosciences Announces Publication of Six-Year JUPITER-02 Follow-Up Results in the Journal of Clinical Oncology",
+      "url": "https://www.biospace.com/press-releases/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-28T01:14:53+00:00",
+      "molecules": [
+        "bevacizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2026-12-30T01:47:58.838760+00:00",
       "type": "press-release"
     },
     {
@@ -6521,7 +6556,7 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6532,7 +6567,7 @@
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
@@ -6543,7 +6578,7 @@
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6554,29 +6589,29 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "ok",
-      "discovered": 43,
+      "discovered": 69,
       "new": 2,
       "errors": 0,
       "bodyMatched": 2,
-      "deferred": 3
+      "deferred": 38
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "ok",
-      "discovered": 2,
-      "new": 1,
+      "discovered": 4,
+      "new": 0,
       "errors": 0,
-      "bodyMatched": 1,
-      "deferred": 0
+      "bodyMatched": 0,
+      "deferred": 1
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "ok",
       "discovered": 34,
       "new": 0,
@@ -6588,7 +6623,7 @@
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6600,7 +6635,7 @@
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6611,7 +6646,7 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6622,7 +6657,7 @@
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-29T03:30:07.918388+00:00",
+      "checkedAt": "2026-12-30T01:47:58.838760+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
