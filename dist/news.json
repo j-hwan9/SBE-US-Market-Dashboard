@@ -6,9 +6,73 @@
   ],
   "classificationVersion": 2,
   "classificationPending": 54,
-  "updatedAt": "2026-12-31T01:31:48.155190+00:00",
-  "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+  "updatedAt": "2027-01-01T01:48:39.140868+00:00",
+  "checkedAt": "2027-01-01T01:48:39.140868+00:00",
   "articles": [
+    {
+      "id": "e57371db948bba9fbeab",
+      "title": "Lupin Launches Vortioxetine Tablets in the United States",
+      "url": "https://www.biospace.com/press-releases/lupin-launches-vortioxetine-tablets-in-the-united-states",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2027-01-01T01:44:57+00:00",
+      "molecules": [],
+      "topics": [
+        "Market overall"
+      ],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2027-01-01T01:48:39.140868+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "5e97419feca4220346ca",
+      "title": "Nuvectis Pharma Highlights Recent Pipeline Progress and Outlines 2027 Development Plans",
+      "url": "https://www.biospace.com/press-releases/nuvectis-pharma-highlights-recent-pipeline-progress-and-outlines-2027-development-plans",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2027-01-01T01:37:24+00:00",
+      "molecules": [
+        "eculizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2027-01-01T01:48:39.140868+00:00",
+      "type": "press-release"
+    },
+    {
+      "id": "9a63c1dfc625f0ea332f",
+      "title": "JP Morgan 2027 Preview: AbbVie Looks to Turn Its Rebuild Into Growth",
+      "url": "https://www.pharmexec.com/view/jp-morgan-2027-preview-abbvie-looks-rebuild-into-growth",
+      "source": "Pharmaceutical Executive",
+      "sourceId": "pharmexec",
+      "publishedAt": "2026-12-31T11:00:00+00:00",
+      "molecules": [
+        "adalimumab"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2027-01-01T01:48:39.140868+00:00",
+      "type": "article"
+    },
+    {
+      "id": "dcb974c92bed0cfebda1",
+      "title": "Seres Therapeutics Announces Exploration of Strategic Alternatives to Maximize Stakeholder Value",
+      "url": "https://www.biospace.com/press-releases/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value",
+      "source": "BioSpace",
+      "sourceId": "biospace",
+      "publishedAt": "2026-12-31T01:38:49+00:00",
+      "molecules": [
+        "pembrolizumab"
+      ],
+      "topics": [],
+      "classificationSignature": "5d635c46807864dd454e34929f673df7bd3c06975802f76bb4a2b04f09a65905",
+      "matchBasis": "article",
+      "firstSeenAt": "2027-01-01T01:48:39.140868+00:00",
+      "type": "press-release"
+    },
     {
       "id": "eca625eb62f98e6d9514",
       "title": "U.S. FDA Accepts for Review BLA for SB27, Samsung Bioepis’ Proposed Biosimilar to Keytruda (Pembrolizumab)",
@@ -6556,7 +6620,7 @@
     {
       "id": "brr",
       "name": "BR&R",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6567,7 +6631,7 @@
     {
       "id": "drugchannels",
       "name": "Drug Channels",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
@@ -6578,7 +6642,7 @@
     {
       "id": "fierce",
       "name": "Fierce Pharma",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6589,29 +6653,29 @@
     {
       "id": "biospace",
       "name": "BioSpace",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "ok",
-      "discovered": 74,
-      "new": 0,
+      "discovered": 72,
+      "new": 3,
       "errors": 0,
-      "bodyMatched": 0,
-      "deferred": 39
+      "bodyMatched": 3,
+      "deferred": 44
     },
     {
       "id": "pharmexec",
       "name": "Pharmaceutical Executive",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "ok",
-      "discovered": 3,
-      "new": 0,
+      "discovered": 2,
+      "new": 1,
       "errors": 0,
-      "bodyMatched": 0,
-      "deferred": 2
+      "bodyMatched": 1,
+      "deferred": 1
     },
     {
       "id": "stat",
       "name": "STAT",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "ok",
       "discovered": 33,
       "new": 0,
@@ -6623,7 +6687,7 @@
     {
       "id": "biopharmadive",
       "name": "BioPharma Dive",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6635,7 +6699,7 @@
     {
       "id": "fiercebiotech",
       "name": "Fierce Biotech",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "unavailable",
       "discovered": 0,
       "new": 0,
@@ -6646,7 +6710,7 @@
     {
       "id": "gen",
       "name": "GEN",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "ok",
       "discovered": 10,
       "new": 0,
@@ -6657,7 +6721,7 @@
     {
       "id": "ddd",
       "name": "Drug Discovery & Development",
-      "checkedAt": "2026-12-31T01:31:48.155190+00:00",
+      "checkedAt": "2027-01-01T01:48:39.140868+00:00",
       "status": "ok",
       "discovered": 25,
       "new": 0,
